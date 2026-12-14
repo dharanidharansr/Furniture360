@@ -1,7 +1,29 @@
-### Furniture360
+# Furniture360
 
-Frappe Evaluation
+Furniture360 is a retail and wholesale furniture trading company
+specialising in solid wood furniture.
 
+## Customisations (3)
+
+### 1. Real-Time Backorder Tracking
+
+- Used Socket.IO to display pending Sales Orders in real time.
+- Implemented `doc_events` hooks to monitor positive stock movements.
+- Created a custom dialog box to notify users about pending Sales
+  Orders when stock becomes available(used app_include_js hook).
+
+### 2. Daily Sales Overview via Telegram
+
+- Configured a scheduler event to trigger daily sales updates.
+- Calculated the total value of today's Sales Orders and Sales Invoices.
+- Integrated the Telegram Bot API to send the daily sales summary.
+
+### 3. Pre-Delivery Packing Checklist
+
+- Created a custom DocType called **Dispatch Evidence** to verify
+  packing quality before delivery.
+- Implemented server-side validation to allow Delivery Note submission
+  only after packing approval is completed.
 ### Installation
 
 You can install this app using the [bench](https://github.com/frappe/bench) CLI:
